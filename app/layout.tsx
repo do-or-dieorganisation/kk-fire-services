@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
 
   verification: {
-    google: "86bFA5caTISGC4HWWnpZSiByZYSrwqu2iib6kEjNPJY",
+    google: "z9_RcGOdNPNweYsmNWThw8jX3euKEX_HA0-Fmglbbl4",
   },
 
   openGraph: {
