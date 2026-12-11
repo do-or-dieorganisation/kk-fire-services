@@ -1,13 +1,41 @@
+
 import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "KK Fire Services | Fire Fighting AMC & Fire Safety Systems in Pune",
+  metadataBase: new URL("https://www.kkfireservices.in"),
+
+  title: {
+    default:
+      "KK Fire Services | Fire Fighting AMC & Fire Safety Systems in Pune",
+    template: "%s | KK Fire Services",
+  },
+
   description:
     "ISO 9001:2015 certified fire fighting contractor in Pune providing Fire AMC, Hydrant, Sprinkler, Fire Alarm & Safety Solutions.",
 
+  applicationName: "KK Fire Services",
+
+  alternates: {
+    canonical: "/",
+  },
+
+  icons: {
+    icon: "/favicon.ico",
+  },
+
   verification: {
     google: "86bFA5caTISGC4HWWnpZSiByZYSrwqu2iib6kEjNPJY",
+  },
+
+  openGraph: {
+    title: "KK Fire Services | Fire Safety Solutions",
+    description:
+      "Fire Fighting AMC, Hydrant, Sprinkler, Fire Alarm and Safety Solutions.",
+    url: "https://www.kkfireservices.in",
+    siteName: "KK Fire Services",
+    locale: "en_IN",
+    type: "website",
   },
 };
 
