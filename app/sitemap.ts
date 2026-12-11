@@ -1,7 +1,8 @@
+
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://kk-fire-services.vercel.app';
+  const baseUrl = 'https://www.kkfireservices.in';
 
   // Service slugs
   const services = [
